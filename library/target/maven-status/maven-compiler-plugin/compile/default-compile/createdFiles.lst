@@ -1,0 +1,4 @@
+com\example\library\model\Category.class
+com\example\library\repository\CategoryRepository.class
+com\example\library\controller\CategoryController.class
+com\example\library\LibraryApplication.class
